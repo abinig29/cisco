@@ -5,9 +5,9 @@
   "main": "server.js",
   "type": "module",
   "scripts": {
-    "start": "node server.js",
-    "dev": "nodemon server",
-    "build": "npm i"
+    "start": "node init && node server.js",
+    "dev": "node init && nodemon server",
+    "build": "node init && npm i"
   },
   "keywords": [],
   "author": "",
